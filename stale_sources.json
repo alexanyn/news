@@ -1,31 +1,12 @@
 {
   "stale_urls": [
-    "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
-    "https://www.brookings.edu/feed/",
-    "https://carnegieendowment.org/rss/publications/",
-    "https://news.google.com/rss/search?q=site:imemo.ru&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:forecast.ru&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:veb.ru+\u0438\u043d\u0441\u0442\u0438\u0442\u0443\u0442&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:bain.com+insights+-jobs+-careers+-hiring&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:deloitte.com+%22M%26A+trends%22+OR+report+OR+study+-jobs+-careers+-hiring&hl=en-US&gl=US&ceid=US:en",
-    "https://stratechery.com/feed/",
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=10-K&dateb=&owner=include&count=40&output=atom",
-    "https://restofworld.org/feed/",
-    "https://news.google.com/rss/search?q=%22FT+Due+Diligence%22&hl=en-US&gl=US&ceid=US:en",
-    "https://russiancouncil.ru/rss/",
-    "https://imaa-institute.org/feed/",
-    "https://news.google.com/rss/search?q=site:worldbank.org&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:state.gov&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:bis.org&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:congress.gov&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:rosstat.gov.ru&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=%22Minchenko+Consulting%22&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:econs.online&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:energyland.info&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:odwyerpr.com&hl=en-US&gl=US&ceid=US:en",
-    "https://news.google.com/rss/search?q=site:raso.ru&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:akospr.ru&hl=ru&gl=RU&ceid=RU:ru",
-    "https://news.google.com/rss/search?q=site:cossa.ru&hl=ru&gl=RU&ceid=RU:ru"
+    "https://news.google.com/rss/search?q=site:fred.stlouisfed.org&hl=en-US&gl=US&ceid=US:en",
+    "https://www.eia.gov/rss/todayinenergy.xml",
+    "https://news.google.com/rss/search?q=site:valdaiclub.com&hl=ru&gl=RU&ceid=RU:ru",
+    "https://news.google.com/rss/search?q=site:csr.ru&hl=ru&gl=RU&ceid=RU:ru",
+    "https://www.readthediff.com/feed",
+    "https://www.rand.org/news.xml",
+    "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
   ],
-  "checked_at": "2026-11-23T20:34:29.847019+03:00"
+  "checked_at": "2026-11-30T21:35:40.689910+03:00"
 }
