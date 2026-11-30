@@ -1,115 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/23/tajikistan-moves-to-leave-icc-amid-us-push-against-court?traffic_source=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3FZMk45aHRWV3NIaWg3cWoxX1A3WDYwbnJlelBOZTR5emJTOU1NOFJNbWJFTC1STmNXT1ExMlRnc3BHQWRLRzNIMnJ1eWpSRG1LSWNfanpDY0xDekl4a3NINm9jTzRyVjRzUFpEMDFwc0toMllDYlNaZkwxYXB6djBKT0FyWi1pZmROZzRjaEJGeEhMaWNJWUllWGZBVndiU1FVNnV2RmlkN2ZrTFJ3cHc4WVU?oc=5",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1130882",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1130879",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9128511",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/23/drone-alerts-are-disrupting-flights-across-russia-foreign-airlines-keep-flying-anyway-a94168",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2tMTDZEYUhaR0lYVlhOTVpicEV6a3VJN2RSV1pVdXMxRmJwQkFUd1hzNWZEa0pSUkJaQ0l6SVNjM1pfMllVR2hNV2FNb2FZUTNuclJzLTdkenNHU3RncUJKUzRKcWswcTJkRkRQZjBuU0h3dDJBdlV0V25nU2xpQlA5UWFnMkZSZnlFMXRsbmQ?oc=5",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVNzTHY5NG1tZHhnTE5HM2Q4ZW5iWDhpSV8wRjgyUy1NbXRqWUxVUXR6OWRZdlIxdm41ZUQtYWhrMTlDUW5qTXJ3UlB0ZFBBVEhXTnV1M01LclhGZG9uUnBHcmVXaUIza2Q0UTJYby1QMGttRDZSVkdfbGh1dmZqTVBtSzlmTXZaTlpYZVBnV3kyY3RpejRRSnYzcUpfemNfaUViTVNMR0FTYktLcE83S3pTUlE?oc=5",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekFodWNTV2dTaVZ6VDJScmUybjJ3QXRURFJjeVNtQVBmOEJkYUZTNnFlMnNKalRWdFdXOWVwTjg1TFU3THJIOU9hSXNtSXZCczVaT0xDYnNKUEJUYXFXbVpTUkhTNWRFb3VIa1RDcHdOMzB4ZVV4cTZ6STBQZ2RWLWNPT2U1RGRHYjIxNEZ1QlFXQXZJMDhJeHdDLUFUc2tSUjJoejc1dGhzTWtkUS1Hb3V1V1hKbXplV3J2Zw?oc=5",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/23/israeli-drone-strike-kills-unrwa-worker-in-gaza?traffic_source=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/gaza-mourns-unrwa-worker-killed-in-israeli-strike?traffic_source=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1130883",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1130881",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9128520",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9128516",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9128515",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9128471",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/23/murmansk-governor-arrested-in-corruption-probe-a94354",
-    "added_at": 1795457210.795119,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvMm9ZN2ZRVFlKSTZVcThaOXQtbXlVZDhjLUVrYk9YdUY0cXZITGNwOFhiSGlSWFhPdWNTQkZNZlEzNXAteDdTVlFGV2xsd0ZILVlWbGF2QVJ2WTA4WGR6MzN5UQ?oc=5",
     "added_at": 1795500621.9479947,
     "source": "parsed_feed"
@@ -4237,6 +4127,141 @@
   {
     "url": "https://adindex.ru/news/marketing/2026/11/30/351742.phtml",
     "added_at": 1796052562.1933584,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416765-prezident-estonii-naznachila",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/thebell_io/40076",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/11/27/state-income-taxes-high-earners",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/insurance/scandal-hit-prudential-japan-to-discipline-25-execs-over-alleged-fraud",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/food-beverage/china-s-nongfu-spring-to-sell-new-hampshire-site-shift-to-california",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/thebell_io/40075",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/tadviser/6552",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-targets-february-launch-for-delayed-small-satellite-rocket",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.prdaily.com/the-scoop-hallmark-seeks-to-dive-even-deeper-into-christmas/",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6b06c5b26ac495ee17a774aa",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60602/",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416760-glavkom-nato",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2227157",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/istories_media/14496",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2227155",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2227151",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2227149",
+    "added_at": 1796062690.3298051,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
+    "added_at": 1796062690.3298051,
     "source": "parsed_feed"
   }
 ]
