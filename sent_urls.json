@@ -1,125 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVl4NjNqN2gwZ0daMjNHNG1lRHU3bmVyQUszYk1BN0U1OXgyYkxJdjcwVjZZSHNQZUZ2VWZYM2g1UjRXTjBPSnpuUlZESWNuMkZHd0tpQnZuT2ZTVDNRR3RuYjlpbWsxWFYzQmxWa2ZMWnU5WUkyNnA4LWk0dHExVWdHRWhhd3J5MnIzNTJYT2pSZmZkaF9CVUVlQjd2OEhQeDZvX1VEb1Q2UzRhZ2I4?oc=5",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/24/2026/chinese-authorities-took-steps-to-stop-stock-market-sell-off",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9129301",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/24/2026/dr-congo-sets-deadline-for-local-mine-ownership-decree",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/spotlight/huawei-crackdown/china-s-huawei-says-it-has-homegrown-answer-to-us-chip-design-tool-curbs",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0ttY1ZZa0d3ajhmMUVZYmhrdHNGd0E4aC0wQWswZzc0UkFrcndsZ3pJUkJQMVF3Rlp0cjdGdkc2bG5XY093OWx6QWdtQVlJMVpRN2QzUUZicGRBZEROT2JUZEdQUTRpWHBpYzNXMVVwN1FQbmZpVmZfTm1leHQzclpZSkdsRk9MWHBzZEpaSlFoVjd0QzZQMnl2SDladHhlTzFmYkhmT2xPSlRTc2o2VmY2ZThoQ0dxbl94NXAxaXFWTHBNb1V6bzhXRTFPQQ?oc=5",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1131031",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1131028",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/24/latvia-mulls-possible-border-closure-with-russia-a94359",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://en.kremlin.ru/events/president/news/81329",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1131034",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1131029",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9129319",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414747-povishenie-mrot",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2223929",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60535/",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-11-24_aeroflot_vnedril_tehnologiyu",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28829",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/11/24/v-rossiyskih-dronah-atakovavshih-ukrainu-nashli-litovskie-sim-karty",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/defense/2223927",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/innovations/2026/11/24/351509.phtml",
-    "added_at": 1795522107.1138165,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.worldpoliticsreview.com/cop31-climate-policy-china-beijing/",
     "added_at": 1795533414.8299372,
     "source": "parsed_feed"
@@ -4282,6 +4162,221 @@
   {
     "url": "https://adindex.ru/news/digital/2026/12/1/351803.phtml",
     "added_at": 1796116332.4168112,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9146976",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.foreignaffairs.com/united-states/spheres-influence-delusion",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.foreignaffairs.com/iran/irans-dispensable-leaders",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.com/newsletters/playbook/2026/12/01/what-van-hollen-wins-even-if-he-loses-01185988",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/malaysia-backs-us-chip-controls-but-rejects-investment-restrictions",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/marine-le-pen-to-meet-giorgia-meloni-in-rome-to-discuss-eus-future/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2227463",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1132584",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2638",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/finance/indonesian-sovereign-fund-s-cio-resigns-amid-weak-profit-outlook",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/01/democrats-children-universal-health-coverage",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWRoUmJ2T0lHTjVKTDI5WFh0ckozdEhpSFkzUVVVZ3UwejQ2SHZGWGZWejM4bUp4VVZYaU9uYTlzZnBLaVVmQ0J4c0dfOGt1WW1fQlVQYnRSdUdhWHFmU2hsM2VuZzdCbGVpcFpLblR1Njl3Z3NzTkhUVmFHbVh0WkRXR1hwMUZMMUVUX3daX0ZlcGdWZGllQUlreGJtS0c0V254Rlo4NzNCdw?oc=5",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/11/30/2026/bidens-antitrust-and-consumer-protection-cops-are-backing-a-new-trust-busting-wave",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/tech/3290656-kitai-ogranichit-eksport-robotov-i-tehnologij?from=rss",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/28913",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/01/1416994-zelenskii-podtverdil",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.prdaily.com/ai-is-creating-a-paradox-for-communicators/",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1132582",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.themoscowtimes.com/2026/12/01/moscow-warns-that-employees-of-dutch-drone-supplier-could-be-targeted-a812418",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2227459",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/thebell_io/40088",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9146972",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/01/sostoyanie-bogateyshih-rossiyan-iz-reytinga-bloomberg-za-god-sokratilos-na-21-milliard-dollarov-bolshe-vseh-poteryal-vladimir-potanin",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/finance/news/2026/12/01/1416975-shohin-dopustil",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/legal/3290981-plata-za-dostup-k-dannym-mvd-dlya-bankov-i-operatorov-svyazi?from=rss",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/thebell_io/40087",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-12-01_bezhavshij_iz_rossii_krupnyj",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-01_mts_obyavila_o_zapuske_5g",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-01_rggu_perevel_korporativnye",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/28916",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/thebell_io/40086",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1132585",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/feature/2026/12/01/voyna",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/defense/2227461",
+    "added_at": 1796128316.7218661,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/publication/tools/programmatic/2026/12/1/351811.phtml",
+    "added_at": 1796128316.7218661,
     "source": "parsed_feed"
   }
 ]
