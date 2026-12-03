@@ -1,220 +1,5 @@
 [
   {
-    "url": "https://www.politico.eu/article/french-presidential-hopeful-teddy-riner-says-ukraine-is-not-our-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/emmanuel-macron-threatens-stop-negotiating-eu-budget-after-december/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/eu-weist-trumps-argumente-fuer-neue-zoelle-zurueck/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/spotlight/supply-chain/japan-seeks-supply-chain-mandate-for-chips-other-critical-goods",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/politics/defense/us-deploys-f-15ex-jets-to-okinawa-in-fighter-drone-warfare-push",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/politics/defense/japan-may-need-public-to-pay-more-to-fund-defense-buildup-advisers",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/dont-backslide-on-defense-spending-senior-us-lawmaker-tells-europe-brendan-boyle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28849",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415383-prioritetom-fns",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60547/",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/moscowcsr/5388",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/top/2026-11-25_zakrytyj_paevyj_fond_investiroval",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/investments/news/2026/11/25/1415388-levan-priobrel-paket",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28851",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6b071d875c626a5b8241c7c1",
-    "added_at": 1795630164.517051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/25/kushner-presses-netanyahu-gaza-peace-plan",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2225001",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/25/2026/us-economy-expands-at-a-rapid-43-in-third-quarter",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNczNWcXJNQVFwUEZ5UjlTc1o0ZFE5NVFYZzA2eTJURHRsMmRMRmc1LTZ1TWszbFYyN05QRHRiQ1VIb1ZxUE9pTUs5WDVya1M0WFJEQ3lCN3J0T3h4bndfa1NyZFB4VFFaby1NWVdRRlFZeGlKdDNnYkRZN0c0eFZQY3VSWS11NW9SbUdndElMZk9oNk1kd0haVWh0Rl9VcTA1MDg1REE1cHZXWk14Umc?oc=5",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/spotlight/work/36-minimum-wage-hike-tests-bangladesh-garment-sector-s-low-cost-model",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/markets/fsb-flags-leverage-risks-in-sovereign-bond-markets-amid-public-debt-rise",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNlk4TkVRZ1drRENTTmhYN05Mc1NhVlUwVzJ0YVJRMHQ2NUxSVklCaS1lMTZ4WFBHN2hjTFlvR05zM3pMVF9sZ1I1VWZlRFlRLWpUWHdVdkc5aVY1VUJZYllTdk14S1AxcG9DaUVuUHpseEowYXdxN3JRa0txdENjYWhadWFIRHRLYldmTXgzSzduWHU1LXlwaTViczVKeHVkQ0ZsOHJ6VWs3eXh3WDRoUTc3Zw?oc=5",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1131495",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/26/puerto-ricos-supreme-court-cancels-major-power-contract?traffic_source=rss",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9130888",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVE1ZllSR0xRNHFVUjR0WWJjQXF2MllxbUV3WUQ2Vno2WFFCbzkyODBvWjE1WmtscC1rdkVLdVJXUDhUUXFiMDZQbS01akV2UjhQQUFwMWp2aWdrdm5ZQy11b0tvX3BkSVU1WmdUV2J4N2l0UF9tcHVqRzBuWkxhRUVsU1FtMTl1aEhRWkx3RFI2VDlraEhKemFOV0ZEX0todDFpTTBsTndhZk0zclNaWk5lNA?oc=5",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/11/26/dzhared-kushner-nazval-putina-istoricheskoy-lichnostyu-i-grossmeysterom-politiki-ego-kollega-stiv-uitkoff-nazyval-rossiyskogo-prezidenta-gumanistom",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9130885",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2224999",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1131494",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9130886",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9130874",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/11/25/mintsifry-hochet-sozdat-platnyy-analog-github-dlya-rossiyskogo-softa",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-11-26_sberbank_predstavil_makroekonomicheskuyu",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9130876",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/researches/2026/11/26/351585.phtml",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/right/2026/11/26/351582.phtml",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/tendencies/2026/11/26/351583.phtml",
-    "added_at": 1795673160.0434291,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
     "added_at": 1795684960.9276178,
     "source": "parsed_feed"
@@ -4502,6 +4287,256 @@
   {
     "url": "https://t.me/istories_media/14520",
     "added_at": 1796234835.942658,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9148542",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/02/india-congress-israel-europe-center-left/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/02/international-law-icj-myanmar-icc-philippines-genocide-human-rights/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.worldpoliticsreview.com/un-secretary-general-race-deadlocked-nusseibeh-grynspan/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.worldpoliticsreview.com/serbia-student-list-vucic-power-transition/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUhTV1NUV1g0Nk96YXpYT1RCajhzZndjVjNhQ0tJWmZSdHh4Q05sUGdRb0s2Q0VyanQ1SFF3dE9rNjUxLTQwREM2aE5wano2ZVFPWVlhWExqdjZ0ZGdjQ1NEZUY0c2dxdnNZRzZzS3Q4SnppdjI1VGpieTNaZ3pJV1l1OFNUTFlkaWNXTXRiSkQzRnRtLVRnVV9CRTVZWG4yRy1EQU82Zmc4cFNDZkpvLQ?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0ZkVHNLQzBHdEZUVkhpMkppNGJnUjVMc0YxZ3p1bm1RZFBja01pOTYyTnJWTXRWT3dMTXZlclhYWlUtMzRtZlFOemkyR2gzYTd0T2FuOV9YdXB0OVBualhGb3hJdl81YTh1WkpsdGRKWlN1THNiT09kYnZhVXJkazF0SllUUUR2WS01WUpnb2JmX3djdTU2SXNEVEQ3SUh0QnhHcjczLTdSaEc0RV9oU2tBZEU2SWNTYmtUZ1pxM1dJTkQtOFpFV2FlLTJOdw?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/markets/commodities/australia-s-bhp-steps-up-copper-push-with-4.3bn-argentina-investment",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/companies/tepco-to-transfer-nonnuclear-businesses-to-new-company-bring-in-investors",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2JWdHlNRTFGNXZjWVI1cXdERjJNMC1URnh1ZDhwaE03VGN1Qzl1cDRXQ3YtSXZuNnhOU3JNOVRTYlhWbWVScGphMXN4aThfQ0R6WC02RC1NcGxyRlVRS2h3SkMyWXpiYi1LS2VPYkFINGYxT0htb2loa1VSTnV1OThKU3ZaSnRib2JGWDBPNkRwMXAta0FQT1daVGM2YWN5XzU1V3BxMDB3QkxiRXBHc1JVMA?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDVYbTJnTVQtaDVFRmNmX0c5blBQR2VxQlpYRGJISE94clhObUNtQWJtclNNNG1WQTg2NG1xejR6Qm9iTjlQUmVfcFNWRER5Zk02dG96UzVqYzV6ZDViejZCY2ZFbVAtcGJDcDV3eDltdEFDV0xRNmJBZzB2NGduSk9penB5aUlzMlU0dTFTSUIzN1dYb1hERG40UE9POFhhTU1CNU1mZTdkVUNQZWpBRGNn?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDk1RmgxYWtFVHN0RzlMa1VqYTBRbDkydFJ1YTFOVnJuRjFucjBkUHMwWENmX1Fud09xZDkxNXhiMlpHOFIyS0tPX3ZobE54eW5iUVNCcXJsYVJLX2R3ZTZHOEVhZU1FZ2k2RGpYR1A3MnpZVVRUa1hmeGNfR2lLenhOemw5RF9zRlNpX2ZJUVBfeEhpWmpLbVZOZ3dmOVJHeDlsdWg1eHNTbjduWUdoQw?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdXpEV3N6RzAzd2NyU0hnR1VRbkhtSEs0djlyOU1IWEhoa1BFX1BIN29YU2VOUk9DanVEQ1lrdk4zN1JwODg4dGN5Y3lQTlZBUnZjTTMxYXQzdGVTRW9PVlVJc1F2UDB4T3MwNjIxcEgxa2MwWlVZLUNnenN3VWV1d1J0a3JHeml2dExIbS1Ib3pJQndEMXZLVWs0UXRSSGxHMTNfaE55aUJuS2pUVWgtMFlPUQ?oc=5",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/nvidias-top-lawyer-day-washington",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.prweek.com/article/1976751/expedia-elmo-wendys-remix-spotify-wrapped-2026",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.prweek.com/article/1976750/watch-kfc-unleashes-dune-part-three-spice-meal-giant-la-sandworm-installation",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.prdaily.com/full-list-of-winners-pr-daily-awards-media-relations-rewards-and-top-agencies-2026/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/tendencies/2026/12/3/351862.phtml",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/03/v-vashingtone-zaderzhali-korrespondenta-pervogo-kanala-mihaila-akinchenko",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/02/12/2026/6b1015c4015bfcb58e4e29f1",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/02/2026/rubio-warns-ukraine-war-could-spill-over-with-unimaginable-risks",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/02/2026/congress-doubts-more-export-controls",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/quote/03/12/2026/6b10edeb424091f23b326edb",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-03_mniirs_razrabotal_aviatsionnuyu",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1133050",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/03/nad-regionami-rossii-sbili-bolshe-900-ukrainskih-dronov-vlasti-nizhnekamska-soobschili-o-povrezhdeniyah-v-promzone",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1133052",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6b10670c618d8e37da81b016",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/digital/2026/12/3/351865.phtml",
+    "added_at": 1796278588.657662,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/publication/analitics/channels/2026/12/1/351823.phtml",
+    "added_at": 1796278588.657662,
     "source": "parsed_feed"
   }
 ]
