@@ -1,70 +1,5 @@
 [
   {
-    "url": "https://www.rbc.ru/society/26/11/2026/6b07d4047577d5f144f06153",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/11/27/v-belarusi-zablokiruyut-spotify-vlasti-zayavili-chto-kompaniya-ne-vyplatila-dolgi-po-nalogam",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9144922",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6ab54c56336bf305510d6ec0",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/28/1416221-obsudyat-partnerstvo",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/technology/news/2026/11/28/1416220-preduprezhdat-vladeltsev",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/28/1416222-rossiya-nanesla-udari",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28885",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28886",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/27/russian-military-flotilla-bound-for-libya-turns-around-after-warship-sunk-a812400",
-    "added_at": 1795845969.9964535,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://meduza.io/news/2026/11/28/vengriya-otmenila-zapret-na-v-ezd-dlya-komanduyuschego-silami-bespilotnyh-sistem-vsu-roberta-madyara-brovdi-ego-vveli-posle-udarov-dronami-po-nefteprovodu-druzhba",
     "added_at": 1795856793.6465838,
     "source": "parsed_feed"
@@ -4617,6 +4552,61 @@
   {
     "url": "https://www.rbc.ru/rbcfreenews/6b13a60d17aba827a26bb0b3",
     "added_at": 1796450607.0428874,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164358",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164342",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2230071",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/technology_and_media/03/12/2026/6b11611453bac39b1f164835",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2230067",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/05/istrebitel-vvs-ssha-f-16-poterpel-krushenie-v-rayone-ormuzskogo-proliva-pilota-udalos-spasti",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/05/1418273-posol-oproverg-ugrozi",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/28963",
+    "added_at": 1796461427.8159387,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/22/11/2026/6b033bb251398ff5591e5d25",
+    "added_at": 1796461427.8159387,
     "source": "parsed_feed"
   }
 ]
