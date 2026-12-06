@@ -1,50 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelk4dmNiYy1md0VoWktBTnhjZ2pGN3JhUTRFaDQwSW9GZVVvLUd5S1NlbGJhOU9RSUhQcWJFQXBhNTBPaVNHNWZxVnlmZ0dyWS1DVlI4c1d1OHMyMklXeWJBWGRkcjVBbVBvZ2tmaVFpQWhFMXROeUFYUW9sN2twOTZDMmotdUNxR18wWHFXRXh0WVdvZ3BlVUJaQTZYaXI0RGZPZ3l5LVJ1RzB3cTJkeUhtNGU?oc=5",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2226611",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9145288",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416321-dva-tankera-podorvalis",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2226617",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9145287",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1132103",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2226607",
-    "added_at": 1795954107.7925553,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
     "added_at": 1795965320.2991507,
     "source": "parsed_feed"
@@ -4427,6 +4382,131 @@
   {
     "url": "https://www.interfax.ru/russia/1133684",
     "added_at": 1796558765.7906578,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1133703",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164720",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164706",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9269",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/feature/2026/12/06/na-etoy-nedele-vse-pisali-o-uorrene-baffete-poznakomtes-s-ego-synom-govardom-on-zadonatil-ukraine-bolshe-milliarda-dollarov-i-s-ezdil-v-stranu-28-raz-s-2022-goda",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/services/3302164-zakon-kalifornii-o-prave-na-chelovecheskoe-obsluzhivanie?from=rss",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9270",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/06/2026/us-backed-dr-congo-miner-chemaf-nears-500m-loan",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/28972",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbU1Id3JPWC1uYkZIcE4yUjNCMkswN1BUUXRSX1VRckE1cUNmM25mSVM3c3MtOEkzWVR2S2tYbFBrejNpb3lEQlhNRFB4R3ZqOGkzTjVsT2NVRGFMN3hzSUNvc1M0ZUFWT2wwVkpuRS1Ka2I0Q1YxVl9scTRvS1BzT3JTelh2eUNJOEZROG1ocDdfMFFFZE5Ral9GODNyakFldi0yNmlMTWZqUG5pUE5vRDVwUnhLU0piRW5mby02QlhQQQ?oc=5",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1133700",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1133698",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/feature/2026/12/06/voyna",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2230411",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNjVpaWk4Q2JWd05fYzVSUzRKdElFU0ZqdFJEX3F2WUJSY0NqX2NtY1NSdDlPRmZ2M1FRTkszSHV6bEhPd1dqNEF5eUZiMnhna1BkZEhZelVUUUczd2hLam9ja1lnOVphNkdrZ2V1VTZHcVBXeTZvRVFsaXdKQlI5UEdqZTJsS1A3UThaYU56Wko3OEJnUlh2bjAxSVE5X0RLZGc?oc=5",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/02/12/2026/6b0f43422310c791cd5683e5",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6a5c7fc29a7947881c21c2ae",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164718",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/06/1418419-rosatom-planiruet",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/economics/23/11/2026/6b03bd7be1eac0b2c97c47a4",
+    "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418420-udar-po-suhogruzu",
+    "added_at": 1796569404.918629,
     "source": "parsed_feed"
   }
 ]
