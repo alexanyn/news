@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1132124",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1132123",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416340-60-postradali-v-albanii",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416337-v-afganistane-zapretili",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/briefings/microsoft-considered-buying-substack",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9145356",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416338-ispanskii-regulyator-nachal",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2226619",
-    "added_at": 1795965320.2991507,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
     "added_at": 1795976958.936702,
     "source": "parsed_feed"
@@ -4507,6 +4447,66 @@
   {
     "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418420-udar-po-suhogruzu",
     "added_at": 1796569404.918629,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9164776",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418464-le-pen-obvinila-fon-der-lyaien",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418447-tramp-potreboval-stavku",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-let-drone-developers-use-defense-training-sites-for-testing",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWtwUHVRdXR2OWNwZ1hjQTRMYkdwSy1qU0xIQmFzRkRiZjNxWjgzaEJIQkJrNTViSjlwTGxLclU0UUJ5YWpPOUdDOUxBdE5jdXZJWEVFYW81bUgtc2tjOC05anJqRk1ZSHI1U2ZjRWJTcEdRQ3hsNkZMdjdUbEJyVi1MZmJ1NkdCZV9ERkdnSGgycTg5RktnQzBLaFlXcVNHd1FjN3gydFpCaFVUS1kwUA?oc=5",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/06/litva-planiruet-ogranichit-marshruty-dlya-rossiyan-kotorye-edut-tranzitom-v-kaliningradskuyu-oblast",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry",
+    "added_at": 1796580184.2274408,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1133708",
+    "added_at": 1796580184.2274408,
     "source": "parsed_feed"
   }
 ]
