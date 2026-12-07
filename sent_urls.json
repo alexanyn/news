@@ -1,145 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1132344",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9146135",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/11/30/izrail-sobiraetsya-annulirovat-pasport-syna-rezhissera-ili-hrzhanovskogo-vlasti-schitayut-ego-radikalnym-provokatorom-kotoryy-deystvuet-protiv-gosudarstva",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/week-asia/politics/article/3376334/why-singapore-talking-tough-us-tariffs",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2227089",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/cbdc-tracker-cited-in-imf-policy-paper-on-which-countries-are-developing-digital-currencies/",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/30/2026/south-africa-is-on-course-for-investment-grade-by-2028",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/30/2026/niger-to-fine-chinese-firms-that-produce-and-transport-its-oil-over-revenues",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/11/30/2026/nigeria-and-togo-seek-50million-for-data-center-investments",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.provokemedia.com/latest/article/who-s-changing-pr-nominations-open-for-the-2027-innovator-25",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/30/israel-moves-to-revoke-passport-of-russian-born-activist-andrei-khrzhanovsky-a812411",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://en.kremlin.ru/events/president/news/81381",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/politics/2227095",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9146193",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1132345",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/society/30/11/2026/6b0d8b1adaec823a24505126",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/11/30/seized-russian-subsidiary-of-german-retailer-metro-appoints-new-acting-ceo-a812409",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9146198",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/society/2227101",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2227097",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/marketing/2026/11/30/351742.phtml",
-    "added_at": 1796052562.1933584,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416765-prezident-estonii-naznachila",
     "added_at": 1796062690.3298051,
     "source": "parsed_feed"
@@ -4567,6 +4427,136 @@
   {
     "url": "https://adindex.ru/publication/analitics/search/2026/12/7/351945.phtml",
     "added_at": 1796656161.809165,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165646",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/politics/international-relations/icc-to-form-negotiation-framework-to-address-us-sanctions",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/politics/international-relations/japan-to-fund-disaster-alert-systems-in-pacific-island-nations",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1133940",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/spotlight/cryptocurrencies/bitcoin-tries-to-regain-footing-after-sell-off-triggered-by-quantum-risks",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2EwSE1UdEwzOWFCb0lJZWk3dmY1RzgyWERLa1RmQ2s3RVZZMV9IaVVRVXVQVXBDdTkxN1huYkJzT2R3R3pCU3RiRFhaenBHN2tEeVMtU0l3bEJzb3NPczRqeHBHR1d0ZlU4aXg0S0tXaTFycEZWQkNNdXl2eTRLTUxpajhGTVRNemNIcjZmSmNfamtGSmJ5MWZfS2VXM2V4Yk0zSUR0YmpmZmxRM2FvY0ZSTUhHM09tRGVoNWtKcDhRYzBmeS1PVy1KRTBJdVo2ZmFnR1BuRQ?oc=5",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/meta-startet-ki-assistent-muse-in-der-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377189/dutch-minister-make-urgent-trip-washington-over-asml-curbs",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/energy/marubeni-to-source-papua-new-guinea-lng-for-east-asia-under-15-year-deal",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/07/1418774-erevane-otkazhutsya",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2230913",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/07/1418779-nachnut-obmenivatsya-dannimi",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2230911",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-07_dikidi_vyhodit_na_rynok_reshenij",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/money/3304677-cian-rekomendoval-prinyat-predlozhenie-t-tehnologiy?from=rss",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT09qMW1sUGxtWmFhTGpvOWtuUWFDcWVmMTJUdlVfTjgwbkJFTGNwWDlycUs4UTdrcUppMmZLTENpMUlpV2tfd243UE13THkwOTczY1ZRNURISThHSGtHSGtEWk1yc3hDd21KSVMyd2tHbmZUYkVvZ1h3dm1saE4weFVhVUxrR19UX2JMOEFGZmsyeU9GNzBjR1BwNmV3RWI3aWJqbw?oc=5",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/07/putin-razreshil-vvodit-vremennoe-upravlenie-v-data-tsentrah-kotorye-ne-otdadut-10-svoih-moschnostey-dlya-resursov-iz-belyh-spiskov",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-12-07_operator_iz_bolshoj_chetverki",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165660",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1133943",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1133942",
+    "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165647",
+    "added_at": 1796666833.493523,
     "source": "parsed_feed"
   }
 ]
