@@ -1,140 +1,5 @@
 [
   {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416765-prezident-estonii-naznachila",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/thebell_io/40076",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/27/state-income-taxes-high-earners",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/insurance/scandal-hit-prudential-japan-to-discipline-25-execs-over-alleged-fraud",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/food-beverage/china-s-nongfu-spring-to-sell-new-hampshire-site-shift-to-california",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/thebell_io/40075",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/tadviser/6552",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-targets-february-launch-for-delayed-small-satellite-rocket",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.prdaily.com/the-scoop-hallmark-seeks-to-dive-even-deeper-into-christmas/",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6b06c5b26ac495ee17a774aa",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60602/",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416760-glavkom-nato",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/politics/2227157",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/istories_media/14496",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2227155",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2227151",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2227149",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/top/2026-11-30_rostelekom_primenit_ii",
-    "added_at": 1796062690.3298051,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnpKRldmVko2WGJrWHhhWVVqUlpiak5tV2puQUdqdDdBNEdMWkZRei1aekZlNmotT0xNQ1A1djdkLVR0TmxSdVpXbVdfTkdVRTJWaGJUc2ZON0VNel9GZTlOb1RrTUZ0dDhEMzc0YVZfanhqNC12RDd3ZF9sRlBLNUJxeUhmMzVnR1VQbWpkYkt2VVZIU3h0R3lDNk14QW5rNnFsMUZGaW9DTnZNeHlXSmlnQjVOQUFiY1hhWlVGWEt1Zw?oc=5",
     "added_at": 1796105118.0333083,
     "source": "parsed_feed"
@@ -4557,6 +4422,171 @@
   {
     "url": "https://www.kommersant.ru/doc/9165647",
     "added_at": 1796666833.493523,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china/",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/politics/international-relations/vietnam-s-capital-to-build-86-floor-trump-tower-next-year",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/china/science/article/3377225/world-renowned-chemist-chen-jingguang-picks-china-after-decades-top-us-labs",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/07/2026/lillys-new-godzilla-drug-more-effective-than-zepbound",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/materials/deadly-attack-on-reko-diq-copper-gold-mine-in-pakistan-5-things-to-know",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165777",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/08/wsj-ssha-ostanovyat-peredachu-razveddannyh-ukraine-v-sluchae-shatdauna",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/08/esli-on-zakonchit-voynu-on-stanet-pervym-kogo-priglasyat-tramp-o-priglashenii-zelenskogo-na-sammit-g20",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60688/",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2230993",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165757",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/08/1418841-fas-i-minfin",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9165790",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/08/1418842-farmproizvoditeli-vistupili-protiv",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-08_issledovatelskij_tsentr",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1134009",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1134005",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/business/04/12/2026/6b12f684c685788a6e30c590",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/08/1418843-armiya-rossii-porazila",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-08_issledovanie_rejtinga_runeta",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-08_chislo_nezhelatelnyh_zvonkov",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYW5wZGJJMGY5MlpOSDJ1Tnc5bFdEOHV4aHJCUjdpMFEwNkpBNTRWVU9DQXhzd1ZhUW5PdVRENWY4cmxFU1Y3ellMMy02VUVxY1VRWTF5eTl4ODNKRlFtamF2UE1xaHlBM2IySG44M0FNdThrSmU1ZEdIOG1nT1VrSnBOanB5S1BfNmZJeFotcHRSSnY5ejVLYW5wS0hubVNUdk5UeFp6UlYxWWF1Wmt2UXQ1dmxQY2REYzFYOHh2V1RPZw?oc=5",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/social_advertising/2026/12/8/351956.phtml",
+    "added_at": 1796709897.9980938,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/digital/2026/12/8/351958.phtml",
+    "added_at": 1796709897.9980938,
     "source": "parsed_feed"
   }
 ]
