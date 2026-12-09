@@ -1,115 +1,5 @@
 [
   {
-    "url": "https://tass.com/world/2227825",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcVZvb3pqOWVYWEZ6OUo4VkNJU0VXbUpGT1BWc01wTHZSTDlmUVRGLXJKdGxXLVB6d3k2d21OWDBleUNyMjhSRndTNWhpc2JxTFJQamV2aURmTGQ0YU9pT1hrRUw?oc=5",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/business-deals/japan-s-shionogi-to-buy-uk-antifungal-developer-for-800mn",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/feature/2026/12/01/revolut-sistematicheski-ignoriruet-pravila-borby-s-otmyvaniem-deneg-chtoby-ne-meshat-razvitiyu-kompanii-govoritsya-v-rassledovanii-lrt",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/istories_media/14508",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1132703",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/12/01/moscow-expels-denmark-s-defense-attache-in-tit-for-tat-move-a812422",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/01/1417124-putin-i-pashinyan",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9147436",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/thebell_io/40094",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/thebell_io/40095",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/investments/news/2026/12/01/1417120-arktikgaz-zakril-knigu-zayavok",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/01/1417136-sbili-296-bespilotnikov",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/politics/28/11/2026/6b0a12c5aecf8074dd883463",
-    "added_at": 1796148383.004925,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
     "added_at": 1796192058.2913795,
     "source": "parsed_feed"
@@ -4437,6 +4327,101 @@
   {
     "url": "https://www.vedomosti.ru/politics/news/2026/12/08/1419089-rf-obespokoena",
     "added_at": 1796753181.899419,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/technology/apple-pay-launches-in-pakistan-as-us-tech-giant-expands-reach",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/salesforces-claude-tax-backfired-customers",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/08/2026/france-announces-plans-for-eight-nuclear-reactors",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.worldpoliticsreview.com/pakistan-balochistan-afghanistan-militant-mining-reko-diq/",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://dealbreaker.com/2026/12/global-arms-industry-grows-european-and-high-tech-firms-reaping-rewards",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9166682",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9166676",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/istories_media/14578",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1134312",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/08/ukrainskie-bespilotniki-atakovali-neftebazu-rosnefti-v-stanitse-dinskaya-krasnodarskogo-kraya-pyat-chelovek-postradali",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9166693",
+    "added_at": 1796796245.2448158,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9166681",
+    "added_at": 1796796245.2448158,
     "source": "parsed_feed"
   }
 ]
