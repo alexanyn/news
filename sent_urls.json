@@ -1,120 +1,5 @@
 [
   {
-    "url": "https://www.kommersant.ru/doc/9164358",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9164342",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2230071",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/legal/3299981-nvidia-otlozhila-podachu-otcheta-v-sec?from=rss",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/technology_and_media/03/12/2026/6b11611453bac39b1f164835",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2230067",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/05/istrebitel-vvs-ssha-f-16-poterpel-krushenie-v-rayone-ormuzskogo-proliva-pilota-udalos-spasti",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/05/1418273-posol-oproverg-ugrozi",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28963",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/politics/22/11/2026/6b033bb251398ff5591e5d25",
-    "added_at": 1796461427.8159387,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2230081",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9246",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9244",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2230085",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/28964",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2230077",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1133545",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60662/",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9247",
-    "added_at": 1796472164.4589424,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
     "added_at": 1796483355.809965,
     "source": "parsed_feed"
@@ -3912,6 +3797,81 @@
   {
     "url": "https://meduza.io/news/2026/12/12/v-zaporozhie-uzhe-27-pogibshih-v-rezultate-rossiyskih-udarov-po-marshrutnomu-taksi-i-avtobusu",
     "added_at": 1797066165.705121,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnVzU2hWVlB2ekVEb05mU3NHU3ZvMVRyb2gzWWFGVG94QzFQQjFwMlBWYlAtcjlTSGtMcFJFcnVVM1FRUzY2Q05Zd1paU1dZQ2JSQXZkVVBmeUpJZUpZMENnb0ozVFJwek52MEV0R1F6dnVBUWdqekVaRlFQdVBGZjFjSnBLU25XY0lfS0VURjRVUVlfc1Fj?oc=5",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29051",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1135194",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420307-kallas-peremiriyu",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420312-vneshnyaya-politika",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/money/3316253-cb-oshtrafoval-raiffaizenbank-za-narushenie-antisanktsionnykh-mer?from=rss",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6aeb46c7ba1d74490ffce768",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9183456",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/12/zelenskiy-zayavil-chto-vzryv-avtomobilya-v-kieve-organizoval-voennyy-pensioner-imeyuschiy-svyazi-s-rossiey-on-uspel-uehat-iz-ukrainy",
+    "added_at": 1797077011.1123052,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/defense/2234053",
+    "added_at": 1797077011.1123052,
     "source": "parsed_feed"
   }
 ]
