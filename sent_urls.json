@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9164776",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418464-le-pen-obvinila-fon-der-lyaien",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418447-tramp-potreboval-stavku",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-let-drone-developers-use-defense-training-sites-for-testing",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWtwUHVRdXR2OWNwZ1hjQTRMYkdwSy1qU0xIQmFzRkRiZjNxWjgzaEJIQkJrNTViSjlwTGxLclU0UUJ5YWpPOUdDOUxBdE5jdXZJWEVFYW81bUgtc2tjOC05anJqRk1ZSHI1U2ZjRWJTcEdRQ3hsNkZMdjdUbEJyVi1MZmJ1NkdCZV9ERkdnSGgycTg5RktnQzBLaFlXcVNHd1FjN3gydFpCaFVUS1kwUA?oc=5",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/06/litva-planiruet-ogranichit-marshruty-dlya-rossiyan-kotorye-edut-tranzitom-v-kaliningradskuyu-oblast",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1133708",
-    "added_at": 1796580184.2274408,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
     "added_at": 1796624098.986521,
     "source": "parsed_feed"
@@ -3807,6 +3747,96 @@
   {
     "url": "https://www.interfax.ru/russia/1135310",
     "added_at": 1797174205.6302562,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1135325",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/13/1420450-evropa-postaraetsya",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/13/1420426-makron-ne-imeet-legitimnosti",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/13/1420423-novii-glava-mid-izrailya",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVWFRa1hJWmNpUC1oZXZ5eXRacGd1bmlYRDY0R0dFZGhZVGg4a0JDZUgway1LLUlTaFVUd2JQYWtIODZZVWtFc3hsUlJoWjRGZVdkUE1pZTgtajU2WUdTQ3pTYzJjZXVRU2wzMHBtRFBzSEY3TVJnem82WFFkYnFDVUhLMFBVWFFWbW1POHZRbmhEcjdCQkNuMDluNm1qa05WeXB3TWJORjBFcHE5U043eFVB?oc=5",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/nvidias-shift-renting-chips-slow-neocloud-shakeout",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/13/visa-ceo-ryan-mcinerney-business-roundtable-chair",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/technology_and_media/12/12/2026/6b1d80b335c0208a5905b838",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1135321",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/13/1420425-v-serbii-meri-bezopasnosti",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/sport/04/11/2026/6aeb0d6d91cd0cddcd040626",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9183910",
+    "added_at": 1797185092.062478,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1135323",
+    "added_at": 1797185092.062478,
     "source": "parsed_feed"
   }
 ]
