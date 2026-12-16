@@ -1,135 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/uk-mercosur-trade-talks-break-down-over-falklands-tensions-minister-admits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/automobiles/made-in-eu-incentives-to-hit-toyota-suppliers-in-turkey2",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1lwSHFOdTFBcUVfS0hYRm92UnU0cVNtREFRVlp4Z0VKNGJwNm9ZY2JPN0lRR0dBSmNYLS11ZmRHczZobXJBVUxXMWRVSl9xbWNtSkc1UDlFTm0yT2U4ZDFTcWVUUi1NNVdiTm11YmVWU19QRUc1TW93SWpGak9IMmdNOC1uaHV0N1ZDdzhURldyZ3BfeFNvMTZpRWxrZUlud0Z5c3AzNkFFX1pFUlpRYlFJaw?oc=5",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/feature/2026/12/09/openai-zayavila-chto-ee-modeli-oprovergli-gipotezu-puankare-dlya-gladkoy-chetyrehmernoy-sfery-etu-zadachu-matematiki-ne-mogli-reshit-desyatiletiyami",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9167323",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/09/1419370-rossiya-ne-dopustit",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134476",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9167339",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/quote/09/12/2026/6b190782324eb58b5e18a917",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60710/",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60708/",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/society/news/2026/12/09/1419371-ne-nuzhen-diplom",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-12-09_yandex_b2b_tech_vydelit_ii-biznes",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/society/news/2026/12/09/1419377-rosatom-zapustil",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134478",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29013",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29014",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1134479",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/top/2026-12-09_fsb_poluchit_dostup_k_dannym",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/tadviser/6590",
-    "added_at": 1796829621.4741576,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami",
     "added_at": 1796839547.2385457,
     "source": "parsed_feed"
@@ -3762,6 +3632,136 @@
   {
     "url": "https://www.cnews.ru/news/line/2026-12-16_na_243_vyrosli_rashody_msp",
     "added_at": 1797433557.1273985,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/kaja-kallas-israel-reset/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9367",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1136099",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1136096",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9368",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3gwYkVscUQ4YzNiYXNQZXlzaFVjMm40YXV4M2hOY3lkbnpsUWdCcEVZeHdld1B5T2ViM1dPNU1lQk84ZTlMVmxNSThBRlVDdEhSal9JeUY1ZEN4SU5DRGlWQzRJZGVlaFNzZXhNMHU5N2tXdmJiYzlleEh0TFhUZkkya0JsZGpoNFZVNFNBR3JVaXB2ZEJVZElrd1NmTk95cHdEeUYyTkZaWnNnWVJV?oc=5",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/china/science/article/3378351/scientists-could-be-one-step-closer-high-temperature-superconductors",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9366",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2236481",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/62f315209a79470cb3a912a2",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9186875",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2236473",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/economics/news/2026/12/16/1421465-obem-seroi-ekonomiki",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/line/2026-12-16_rossiyane_smogut_besplatno",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60787/",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29105",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.themoscowtimes.com/2026/12/16/putin-offers-up-to-119k-in-debt-relief-to-army-recruits-facing-bankruptcy-a812546",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/istories_media/14689",
+    "added_at": 1797444163.6489646,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnFEa0pDRWF1Xzluc2hfbUZiRFBNUXpPTUZVZUl6VVVCNnhnQ2NYNmVOb3R2NlFsWkNTQVd0bENaX3Y4VmxDYkVpZEVVemNfUHc1NUdUYTc1Yjc2SUwtUHBHTXRab210YWZWV2dMS1R3bHY3NFFUalVZUTJXV0RNRzJ6T01sMDdhWktvWC1SWW4yS1VYNGlOemhLUlc2X3FJQXdRTlVWOVNtdjdmV0E?oc=5",
+    "added_at": 1797444163.6489646,
     "source": "parsed_feed"
   }
 ]
