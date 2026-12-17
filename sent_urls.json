@@ -1,130 +1,5 @@
 [
   {
-    "url": "https://www.kommersant.ru/doc/9168084",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/v-vengrii-prekratili-rassledovanie-protiv-premier-ministra-madyara-ego-pytalis-obvinit-v-krazhe-telefona-kotoryy-on-vybrosil-v-dunay",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134719",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29025",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1134720",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9168094",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/ft-ukraine-posle-voyny-potrebuetsya-na-oboronu-900-milliardov-dollarov",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/vpolne-veroyatno-chto-i-ne-poluchitsya-putin-o-bystrom-vosstanovlenii-krymskogo-mosta",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134717",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9168092",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134718",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/putin-poobeschal-podderzhat-chetvertyy-srok-nabiullinoy-vo-glave-banka-rossii-po-zakonu-etot-post-mozhno-zanimat-ne-bolshe-treh-srokov-podryad",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/bloomberg-k-2029-godu-ezhemesyachnye-veteranskie-vyplaty-budut-poluchat-5-5-milliona-rossiyan-prichinu-vy-znaete-sami",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29026",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/12/10/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-a812496",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9168087",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/istories_media/14606",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/istories_media/14607",
-    "added_at": 1796905042.895659,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
     "added_at": 1796915393.8658404,
     "source": "parsed_feed"
@@ -3767,6 +3642,141 @@
   {
     "url": "https://adindex.ru/news/researches/2026/12/17/352226.phtml",
     "added_at": 1797508961.1997275,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/17/premier-velikobritanii-predlozhil-uprazdnit-palatu-lordov-odin-iz-krupneyshih-zakonodatelnyh-organov-v-mire",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/britain-consider-new-options-uk-eu-relationship-andy-burnham/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/economy/global-economy/article/3378476/where-were-other-eu-leaders-when-dutch-pm-asked-trump-take-match-act-table",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHdCTUFkTmRJZG10YURyUnl3U3NScDItcEgwdnBpMm1qVTdPalJiWGE5dWxNcF9qbDNXWHlwVkF1NndpY2s5czdFajdiWUVlWU52RXRrNlcxVjRva0Z1d3B1cWdvZTRTTTNxOG5uSnFHUzRhdUhqaXdHT3RaZHM1YXE0anpGUE9KM2dkdE1VbFNsZlhuTHdwWFRNQjFhd3MxU2JlNkRqaXU0V0NBZlVDSlNrVndjVWRT?oc=5",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29114",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2236969",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/17/evrosoyuz-prinyal-22-y-paket-sanktsiy-protiv-rossii",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/legal/3329606-es-smyagchit-ogranicheniya-dlya-rossiyan-s-vizami-d?from=rss",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2237041",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9187703",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/17/besplatnye-rasshireniya-naprimer-adblock-fast-peredayut-chuzhoy-trafik-obnaruzhili-issledovateli-eto-grozit-problemami-s-zakonom-zatronut-pochti-million-rossiyskih-adresov",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-12-17_zapushchena_gigantskaya_fabrika",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421737-gruzoperevozki-po-severnomu",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1136312",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1136310",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9187698",
+    "added_at": 1797519949.1962411,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/defense/2236973",
+    "added_at": 1797519949.1962411,
     "source": "parsed_feed"
   }
 ]
