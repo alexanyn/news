@@ -1,75 +1,5 @@
 [
   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1134832",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/10/2026/tko-formula-1-have-held-takeover-talks",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/presidentielle-2027-le-barometre-de-linfluence-en-ligne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/us/article/3377645/china-could-back-us-north-korea-talks-counter-russian-influence-says-victor-cha",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1134833",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2233221",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/top/2026-12-10_yandekstaksi_zanyalsya_tyazhelym",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/10/rossiya-naraschivaet-voennuyu-gruppirovku-v-kaliningrade-zayavil-zelenskiy",
-    "added_at": 1796926108.483133,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
     "added_at": 1796969066.4906812,
     "source": "parsed_feed"
@@ -3732,6 +3662,141 @@
   {
     "url": "https://tass.com/defense/2237369",
     "added_at": 1797530778.5218616,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.worldpoliticsreview.com/sara-duterte-impeachment-philippines-political-feud/",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/13/12/2026/6b1eae48a078133c7e72803b",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.worldpoliticsreview.com/eu-india-mother-of-trade-deal-global-trade-us/",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWExKcFVIaWxNUVFKN3BHVG83YXhPS2k0Vm1ZcXNobjNTejFBam1XaUR1UmRDTHNIVGdZMTcyX1pnQTh3RlU0NHZFdGNoYmFZaldwSW4tc2dmeVgwZl9Bb1MtckJnRUNTRmJGSG11ajVsTXBJTmQ2ZFcxb1dFY2pIU09zWjBZQXFSZ1JnQUpJTzFRVTJIcVB3Rjljb252Tkhaa2RYUTROTVc3MXhzVHFGNA?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONklucC1NbmZEV1hRdGtURVQwTWNHVk1yNDVQMlpUb05BQlBMWDV3SElxckcxWkVKaFlITlh5SUFpWFJFLWE1TUpsSVg2TDZzNDhHd0Rmc0tzMGNjTG9hYk5xSWIyVkVpZ2VwTThKazllaHRSR1dGTG5OTjRnRU10Y3QwZVNLWWdjZEQ3QWdINjNLcXMxMXlnMkRMbHFVYjdlcEtzbG5UUVhtSDNubDV0TWw3VXFiMUtOM08wODQxd0RqT2tPbm9aNw?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1136409",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1136406",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV93R19oTVJEc2IzbXNoLTVkUkRIdFJqQTFrQURsQm1NcGpZdEw4UU8wcjMzX1FBTmhYU0VTOTdxTnlWWXFESmNpOW95bjFEbG1vdVJMSzlxLTZ2X2xsV3pwaHNMYVVETU5WdC1fR0F4d3NHRTVnTy0ybm1rQmpTZWl5QkJnZC1JOHJDNklwYl9fSkRFcDRlc19wX2VPTUFoc1kwaExteUJXWFpfMTlpVEhJSW9GUQ?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421886-mid-ne-isklyuchil",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/technology/news/2026/12/18/1421890-pravila-distantsionnogo",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/money/3331671-rossijskij-biznes-predlozhil-izmenit-usloviya-subsidirovaniya-ii-chipov?from=rss",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1136408",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9188087",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/18/sud-v-ssha-prigovoril-rossiyskogo-hakera-k-vosmi-godam-tyurmy-po-delu-o-kiberatakah-na-amerikanskie-npz",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdzF1YmJ4cmphdUZ4ZEM5SU5wMFVSTjBLMFlvQzBmc256RENrSkVod3dneUU2WG5BblNWWW0tbHNwc1hiVGlxc0hhRWUyVWpNU1RPWkIyOGRfQ0d6LTNQSjdObTBhcG94LUU3ZDlyMjlBMVU3NFBQOEtZZnJSQzRWamRlT2FEQUdnVnFOVmFWX3Z4OFRtV04wYnZMaWF3R0NDN0E2UktOZjhwaXZIc2JNSUwycWpVSlU3TkdkS053NUdTTXVEaHc?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDc2b2pteGRtakMzWFFFTmRhMGFDekRYbUlCSm1YOFgySTJJZ3dMT1EybU12YWpzbU13OVhGSjFrbHJYaDFlbkZGWENkUmFaaEtfU3k3RTN0cEdPN21jS3U4LUVnd0tTa1llTGl5NlIxWXhQb01wZzFra0Jlc3Q1UEEtYTR0a2gzTzZrcnhpLTNrTzlJZ0dRTWlXNXd4N2paQXh1WU5yaVVaN25yc1F2dko4RF94bDFCUVMtamF2QmUyMDBRdXpmVw?oc=5",
+    "added_at": 1797573775.4894817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/tendencies/2026/12/18/352239.phtml",
+    "added_at": 1797573775.4894817,
     "source": "parsed_feed"
   }
 ]
