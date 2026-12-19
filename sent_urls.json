@@ -1,135 +1,5 @@
 [
   {
-    "url": "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2233999",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9183349",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9183354",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/12/1420280-armiya-udarila",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1135149",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/11/senatory-predlozhili-privlekat-pozharnye-chasti-mchs-k-territorialnoy-oborone-menshe-dvuh-nedel-nazad-v-eti-chasti-razreshili-otpravlyat-srochnikov",
-    "added_at": 1797055398.9998903,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9183394",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377826/almost-1500-myanmar-nationals-sent-back-malaysia-return-amid-safety-concerns",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6b021389c0554352da68f99a",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60743/",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29049",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/12/v-zaporozhie-uzhe-27-pogibshih-v-rezultate-rossiyskih-udarov-po-marshrutnomu-taksi-i-avtobusu",
-    "added_at": 1797066165.705121,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
     "added_at": 1797077011.1123052,
     "source": "parsed_feed"
@@ -3882,6 +3752,81 @@
   {
     "url": "https://www.vedomosti.ru/politics/news/2026/12/19/1422244-o-gotovnosti-sosedei",
     "added_at": 1797660167.5456798,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9203516",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9203508",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/19/luidzhi-mandzhone-prigovorili-k-35-godam-tyurmy-po-delu-ob-ubiystve-glavy-strahovoy-kompanii-unitedhealthcare-brayana-tompsona",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6b2409178ce5c6b542047232",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9203529",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1137670",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378703/singapore-unveils-first-f-35b-jet-us-under-f-16-replacement-plan",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9203526",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2238251",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60813/",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2238257",
+    "added_at": 1797670973.232619,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/19/1422256-rezhim-chs",
+    "added_at": 1797670973.232619,
     "source": "parsed_feed"
   }
 ]
