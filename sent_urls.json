@@ -1,80 +1,5 @@
 [
   {
-    "url": "https://t.me/the_financial_times_journal/9338",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9183811",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9340",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9341",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/politics/07/12/2026/6b166a2261d4edbc46cb3549",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/13/1420411-armeniya-gretsiya-podpisali",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/thebell_io/40235",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/money/3318275-roskomnadzor-vydelyaet-finansirovanie-dlya-internet-blokirovok?from=rss",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1135310",
-    "added_at": 1797174205.6302562,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.interfax.ru/world/1135325",
     "added_at": 1797185092.062478,
     "source": "parsed_feed"
@@ -3812,6 +3737,66 @@
   {
     "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "added_at": 1797768380.763461,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9204022",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9204026",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/05/12/2026/6b13c6f73a19d6cb92c4ccd9",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/20/1422368-hakeri-pohitili-evro",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2238495",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1137799",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/finances/02/04/2026/69ce17539a7947dc98bab1e9",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/transport/3338309-oplata-po-biometrii-v-elektrobusah-moskvy?from=rss",
+    "added_at": 1797779752.335817,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29140",
+    "added_at": 1797779752.335817,
     "source": "parsed_feed"
   }
 ]
