@@ -1,140 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/17/premier-velikobritanii-predlozhil-uprazdnit-palatu-lordov-odin-iz-krupneyshih-zakonodatelnyh-organov-v-mire",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/britain-consider-new-options-uk-eu-relationship-andy-burnham/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/economy/global-economy/article/3378476/where-were-other-eu-leaders-when-dutch-pm-asked-trump-take-match-act-table",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHdCTUFkTmRJZG10YURyUnl3U3NScDItcEgwdnBpMm1qVTdPalJiWGE5dWxNcF9qbDNXWHlwVkF1NndpY2s5czdFajdiWUVlWU52RXRrNlcxVjRva0Z1d3B1cWdvZTRTTTNxOG5uSnFHUzRhdUhqaXdHT3RaZHM1YXE0anpGUE9KM2dkdE1VbFNsZlhuTHdwWFRNQjFhd3MxU2JlNkRqaXU0V0NBZlVDSlNrVndjVWRT?oc=5",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWNieEg1aV9jTi1FdWstMS1xWjV2emg0V1dmclhmNEZvaWdSUWpSWHYwaTFYNmxXbDYyMWZvYVN4YkpEenV1TmFNaEdhRjJSTHJCNkNmQ21lQlNLQ3Q3TEdhcWFJaVp6TkZMUV9hQTVUa1dDNE8yeXljcFQyanhhQUxyUmtCd3dKTmlLeGlaRUdtd2RjOTIwTkRnS1paUVJwdEs3bm5ENnQ5Y280UTJRVTJQTQ?oc=5",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29114",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/world/2236969",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/17/evrosoyuz-prinyal-22-y-paket-sanktsiy-protiv-rossii",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/crypto/3329875-gosduma-osvobodila-sdelki-s-usdt-ot-nds?from=rss",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/legal/3329606-es-smyagchit-ogranicheniya-dlya-rossiyan-s-vizami-d?from=rss",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2237041",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9187703",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/17/besplatnye-rasshireniya-naprimer-adblock-fast-peredayut-chuzhoy-trafik-obnaruzhili-issledovateli-eto-grozit-problemami-s-zakonom-zatronut-pochti-million-rossiyskih-adresov",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/top/2026-12-17_zapushchena_gigantskaya_fabrika",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/business/news/2026/12/17/1421737-gruzoperevozki-po-severnomu",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1136312",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1136310",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9187698",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/defense/2236973",
-    "added_at": 1797519949.1962411,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
     "added_at": 1797530778.5218616,
     "source": "parsed_feed"
@@ -3732,6 +3597,126 @@
   {
     "url": "https://meduza.io/news/2026/12/24/ft-ogranicheniya-na-eksport-reaktivnyh-dvigateley-iz-kitaya-udarili-po-ukraine-silnee-chem-po-rossii-hotya-kiev-sam-ih-dobivalsya",
     "added_at": 1798114613.1613033,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208330",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208302",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdDRJRnBJVkRVaUZOR0gwdERhREtxVzNxLUdOVGdFVWpxZW9lRTlZVnhHcWhmcjZKUzBvVmF3NWIyQTUzUUs0UWM0Q1J3bExsaW9oTGVVQ250eWlDdUJONzdDbm94X0NHWlVGcEdtSDd4MFg1eVd2QWdyYnRhSDFtYTNnTWh3R1VXZ2xnVXEtSVAtRWVBT3dFVG9GU0JYRjFaQjVkZTlIdG5EenA5ZHlrMW1RTnlBZw?oc=5",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1138771",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/digital/2026/12/24/352455.phtml",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1138768",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/finance/news/2026/12/24/1423735-kurs-evro",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/frank_media/25269",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-12-24_edinstvennogo_proizvoditelya",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208340",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3FaQ0JzQndaeUFoa3lLdUs5bG5lU3ktSHBKSmtfUVJ4bVJQYWJSSEwzaFo5SVZGWXBtSjA2blc4Z0FqZ1FFcURxNE9BNHp6LWQxeFZycGRxelJKZEwyLVlueHhmTzh0MHRRV0xBUEM2NGlaLU5TV0J6TnVvY0ZtRGtpQVkxemswbUFSMVJ5a1FJSldTTFpYMlVoU3AzbHJCX3d6Q3lB?oc=5",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1138767",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/24/1423739-vengriya-oplatila-paksh-2",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2240669",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29194",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.themoscowtimes.com/2026/12/24/former-british-defense-minister-says-russia-summoned-him-to-military-court-a812610",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW5VSzBCb05iLUpiS0VGOThzYVpuTlgweTE1QVQyczBJWnA3YlpOd2NxeHp4OU00RkdYZDhaTFFBaS14ZFB6YTFFcnFuMlNJUmlEVnJ5Q1RPa2xaSTVaSG9CTUZGWGFPc1VLVjlGMW9pVGgzLXU2R21zLVhVcm1keWNjSTdaOHQ1ejNlVEtVZ1Eyd3dxbXBFeFh0TlZ3bE5vNmRGTjlSczJMUndjaHoxekpIZXRjWmxyZ0xHbVpkTXQ?oc=5",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/tendencies/2026/12/24/352456.phtml",
+    "added_at": 1798124800.354131,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://adindex.ru/news/releases/2026/12/24/352446.phtml",
+    "added_at": 1798124800.354131,
     "source": "parsed_feed"
   }
 ]
