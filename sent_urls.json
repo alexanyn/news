@@ -1,230 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1136363",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9187872",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/17/2026/south-africas-mtn-admits-iran-sanctions-dealings",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://dealbreaker.com/2026/12/astrazeneca-enters-rare-obesity-disorders-through-10b-rhythm-pharma-acquisition",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjZ1QjQxOUs2NkowaXY3b3VGR3IxZ2FYRGlzTVhzeHR4ZGRhQ09PV0tyTndDTEV4N190NFlxM2Nuc1V2ek1DZVVxVFJweXF1SkNBOTFXZ21EUzJXMEpKV3dmRzdwQ25EVVZ2MmVMbHVIMlE5RmV6RFN2RTB6TWJVLTFJTUtrU2RyYVFzUG5KRXluZ01JWnNmUUhBZ2RSTHFPQjlSUkw3ZDRpWUJBX0dSUTN3M2M?oc=5",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6b23fbccde89004c0e462b62",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-12-17_rekomendatelnye_sistemy",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-12-17_mgu_i_rosatom_podpisali",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/17/belousov-zayavil-chto-nato-hochet-nanesti-rossii-strategicheskoe-porazhenie-na-rubezhe-2030-h-godov",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/17/my-vynuzhdeny-voyska-vystavlyat-na-ugrozhaemyh-nam-napravleniyah-putin-zayavil-chto-chislennost-armii-vyrosla-iz-za-poyavleniya-novyh-chlenov-nato",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/politics/2237377",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/defense/2237369",
-    "added_at": 1797530778.5218616,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.worldpoliticsreview.com/sara-duterte-impeachment-philippines-political-feud/",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.atlanticcouncil.org/dispatches/cuba-and-nicaragua-are-losing-friends-in-their-own-hemisphere-colombia-is-the-latest/",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/politics/13/12/2026/6b1eae48a078133c7e72803b",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.worldpoliticsreview.com/eu-india-mother-of-trade-deal-global-trade-us/",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWExKcFVIaWxNUVFKN3BHVG83YXhPS2k0Vm1ZcXNobjNTejFBam1XaUR1UmRDTHNIVGdZMTcyX1pnQTh3RlU0NHZFdGNoYmFZaldwSW4tc2dmeVgwZl9Bb1MtckJnRUNTRmJGSG11ajVsTXBJTmQ2ZFcxb1dFY2pIU09zWjBZQXFSZ1JnQUpJTzFRVTJIcVB3Rjljb252Tkhaa2RYUTROTVc3MXhzVHFGNA?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONklucC1NbmZEV1hRdGtURVQwTWNHVk1yNDVQMlpUb05BQlBMWDV3SElxckcxWkVKaFlITlh5SUFpWFJFLWE1TUpsSVg2TDZzNDhHd0Rmc0tzMGNjTG9hYk5xSWIyVkVpZ2VwTThKazllaHRSR1dGTG5OTjRnRU10Y3QwZVNLWWdjZEQ3QWdINjNLcXMxMXlnMkRMbHFVYjdlcEtzbG5UUVhtSDNubDV0TWw3VXFiMUtOM08wODQxd0RqT2tPbm9aNw?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1136409",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1136406",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcV93R19oTVJEc2IzbXNoLTVkUkRIdFJqQTFrQURsQm1NcGpZdEw4UU8wcjMzX1FBTmhYU0VTOTdxTnlWWXFESmNpOW95bjFEbG1vdVJMSzlxLTZ2X2xsV3pwaHNMYVVETU5WdC1fR0F4d3NHRTVnTy0ybm1rQmpTZWl5QkJnZC1JOHJDNklwYl9fSkRFcDRlc19wX2VPTUFoc1kwaExteUJXWFpfMTlpVEhJSW9GUQ?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/18/1421886-mid-ne-isklyuchil",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/technology/news/2026/12/18/1421890-pravila-distantsionnogo",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/money/3331671-rossijskij-biznes-predlozhil-izmenit-usloviya-subsidirovaniya-ii-chipov?from=rss",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1136408",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9188087",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/18/sud-v-ssha-prigovoril-rossiyskogo-hakera-k-vosmi-godam-tyurmy-po-delu-o-kiberatakah-na-amerikanskie-npz",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdzF1YmJ4cmphdUZ4ZEM5SU5wMFVSTjBLMFlvQzBmc256RENrSkVod3dneUU2WG5BblNWWW0tbHNwc1hiVGlxc0hhRWUyVWpNU1RPWkIyOGRfQ0d6LTNQSjdObTBhcG94LUU3ZDlyMjlBMVU3NFBQOEtZZnJSQzRWamRlT2FEQUdnVnFOVmFWX3Z4OFRtV04wYnZMaWF3R0NDN0E2UktOZjhwaXZIc2JNSUwycWpVSlU3TkdkS053NUdTTXVEaHc?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeDc2b2pteGRtakMzWFFFTmRhMGFDekRYbUlCSm1YOFgySTJJZ3dMT1EybU12YWpzbU13OVhGSjFrbHJYaDFlbkZGWENkUmFaaEtfU3k3RTN0cEdPN21jS3U4LUVnd0tTa1llTGl5NlIxWXhQb01wZzFra0Jlc3Q1UEEtYTR0a2gzTzZrcnhpLTNrTzlJZ0dRTWlXNXd4N2paQXh1WU5yaVVaN25yc1F2dko4RF94bDFCUVMtamF2QmUyMDBRdXpmVw?oc=5",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/tendencies/2026/12/18/352239.phtml",
-    "added_at": 1797573775.4894817,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
     "added_at": 1797584574.7948503,
     "source": "parsed_feed"
@@ -3802,6 +3577,101 @@
   {
     "url": "https://meduza.io/news/2026/12/24/putin-prekraschenie-ognya-v-tselom-soblyudaetsya-rossii-nikto-ne-predlagal-ob-edinit-tri-korotkih-peremiriya-v-edinoe",
     "added_at": 1798135348.4881055,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208688",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208656",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVdaNjVoWnd3VmJBOXBHNlhLRW9BV1Byb2VVbDR0Ulc1V0VsZmxQaDJ4ekZZQmNXY2JqQXRkZy14Vmp5WFlsV0wwb3ctMHNiTHM1Zy1uN25IenBMTk15R0F4YU5tUFpIdnRzVGFYazJ2anhiUnA3b250UExoR0phMFJTLWY1c2MwQkd1WU5uMDhsaElyUHJmRGk2VUdJcFZHUk1aenFrSTRRMS1QNUpkNlF3?oc=5",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWENZUXVwV0lHNDNMNlZjV3J4bTUzRkxrcEZOWDJ1RC15cEQyaFB1S25fbnUxRDhxQzlpczR6TjRjamhvX0lyVWV2YnhYYmNzamJtRVJkaXVBcmdqZlU5SDVCZXU5RVRIcGhWTWJVckcyaktET253cXY3Y0YwVjNTRzRFWWloRmpnZWZQano2ZGNLblBNejl5NQ?oc=5",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/business/1138839",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/24/2026/forecasters-see-oil-glut-in-2027",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.theinformation.com/briefings/pentagon-says-will-hire-companies-hack-foreign-adversaries",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2240981",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2240971",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/moscow/1138840",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9208651",
+    "added_at": 1798178712.5414674,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2026/12/25/tramp-poobeschal-peredat-ukraine-rakety-perehvatchiki-patriot-no-ne-utochnil-kogda-zelenskiy-obvinyal-ssha-v-namerennoy-zaderzhke-postavok",
+    "added_at": 1798178712.5414674,
     "source": "parsed_feed"
   }
 ]
