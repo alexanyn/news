@@ -1,55 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFBfb3FaM2ZYRHJHR0s1d2pxMTZaOE9CSkdaRUN0MFQ4S0wyRF9Sa3FFMFN1aFNfYkVNVmZ3R2NYYjdjUFM4elQwa3h6Mm9KckVNM1hKd2R5aWJBUVhzLUFEZEJic1kxcTQ1QVNQQ3NWSXV2ZlZFRm9pc2NMZExrSmZyaXBRbGl2eUd3dnNVdlEydHdXc2s0?oc=5",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29134",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/military/article/3378719/could-chinas-gj-12-stealth-drone-variants-form-eyes-and-fist-team",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/politics/news/2026/12/19/1422274-verhovnii-sud",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/19/estoniya-zavershila-stroitelstvo-ukrepleniy-na-granitse-s-rossiey-s-2015-goda-na-eto-potratili-bolee-160-millionov-evro",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/19/sbu-obvinila-66-letnego-urozhentsa-tomskoy-oblasti-v-organizatsii-podryva-mashiny-s-voennymi-v-kieve",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.rbc.ru/rbcfreenews/6b262ae50a4257927a1eb010",
-    "added_at": 1797681760.9069502,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://meduza.io/feature/2026/12/19/zelenskiy-mozhet-ne-prinyat-otstavku-zaluzhnogo-s-posta-posla-v-velikobritanii-istochnik-meduzy-blizkiy-k-ego-ofisu",
     "added_at": 1797692625.35267,
     "source": "parsed_feed"
@@ -3472,6 +3422,56 @@
   {
     "url": "https://tass.com/defense/2241471",
     "added_at": 1798276101.8989537,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139093",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139091",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139090",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/interview/1139052",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29215",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9224967",
+    "added_at": 1798286885.6833293,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9224962",
+    "added_at": 1798286885.6833293,
     "source": "parsed_feed"
   }
 ]
