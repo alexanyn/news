@@ -1,120 +1,5 @@
 [
   {
-    "url": "https://t.me/the_financial_times_journal/9422",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9419",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/the_financial_times_journal/9420",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/legal/3344203-zapret-stavok-na-terakty-i-smert-ljudej?from=rss",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9205583",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29156",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29157",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDNoelI0NWNLcGx4RUpDTmoybWhnbnBDZTZhdHZLRkcxSXFzcHIwdm1fMmQyajc2QVhCZkJXbHNXWXJIZ0U0QkVwcEljcVRCSklRTHMtZ0JyYmxVUVRweGhzNUtmSy1FNWlUdC1LNzhHay1VQXFSLU1EekdtbjVkbl9VVE84bktINEkxbUtmeWt3bjFTcVkyZy1ua3lNUUI3bXBRQ01iSkhDSGhWMmFZQW0taE9YLVVhWVctWTVPaXZwYU0xMlY0?oc=5",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1138114",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/22/nato-perebrasyvaet-v-rumyniyu-sredstva-dlya-perehvata-bespilotnikov-iz-za-rosta-chisla-atak-v-chernom-more",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/digital/2026/12/22/352342.phtml",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1138112",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/auto/news/2026/12/22/1422826-prodazhi-novih-avtomobilei",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1138113",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-12-22_ii-agenty_smogut_uchitsya",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29154",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/22/posle-udara-po-krymskomu-mostu-v-kerchenskom-prolive-zapustili-besplatnuyu-perepravu-zheleznodorozhnaya-kompaniya-prizvala-ne-ezdit-v-krym",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/society/2239171",
-    "added_at": 1797930402.341435,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
     "added_at": 1797941494.9708416,
     "source": "parsed_feed"
@@ -3322,6 +3207,56 @@
   {
     "url": "https://www.interfax.ru/russia/1139558",
     "added_at": 1798535054.604407,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9226506",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/frank_media/25313",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9226532",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60904/",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2026/12/29/1424877-mozhet-postroit",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29241",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29239",
+    "added_at": 1798546161.0713756,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.themoscowtimes.com/2026/12/29/fsb-arrests-cybersecurity-ceo-accused-of-aiding-ukraine-a812631",
+    "added_at": 1798546161.0713756,
     "source": "parsed_feed"
   }
 ]
