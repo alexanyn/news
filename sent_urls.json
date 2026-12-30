@@ -1,235 +1,5 @@
 [
   {
-    "url": "https://www.worldpoliticsreview.com/un-catherine-pollard-caretaker-secretary-general-guterres/",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/business/1138532",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://asia.nikkei.com/business/automobiles/thailand-auto-sales-rise-17-on-year-in-november-on-strong-ev-demand",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://vc.ru/transport/3348410-isk-protiv-tesla-iz-za-dtp-s-avtopilotom?from=rss",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.semafor.com/article/12/23/2026/how-2026-rewired-africas-energy-outlook",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29179",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/23/opros-20-rossiyan-zhdut-chto-v-2027-godu-s-dengami-budet-huzhe",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cbr.ru/press/PR/?file=639336386686038830NPS.htm",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "http://government.ru/news/60860/",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cbr.ru/press/PR/?file=639336351843267954CRHIST.htm",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423383-pribil-t-banka",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/economy/2240097",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.cnews.ru/news/line/2026-12-23_v_gorode-sputnike_kolskoj",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/tadviser/6651",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29180",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/defense/2240103",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/istories_media/14756",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/publication/opinion/creative/2026/12/23/352408.phtml",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://adindex.ru/news/releases/2026/12/23/352409.phtml",
-    "added_at": 1798038812.7868738,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1ZpU2R3ZlRQV3B1YUNmcV9QZDN4cS1oRXFVS0pZb05uYWRlYm9wdzRqcmZqRWpPUnk4MHA5U3ZHd1drTXFjdEVqdUFMejFtQjFiMzRnUnpFY1pWNXBDZGx2ckxjckhWQko1ZEI0LUVRY2tqWHEwallHQzd4VDVRN29hamF0NXFSbTU2anpPY0liY0dsNWVBUUVuWC1VNjhJYXRlNEVzbHJ6VmMzYkVFMA?oc=5",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.worldpoliticsreview.com/milei-argentina-two-speed-economy-exports/",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1138574",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1138571",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9207461",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.themoscowtimes.com/2026/12/23/kremlin-says-europe-can-hardly-mediate-ukraine-talks-a812606",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/23/mvd-latvii-podtverdilo-meduze-chto-annulirovalo-vnzh-shesti-rossiyan-zhurnalistov-i-chlenov-ih-semey-i-otkazalos-ob-yasnyat-pochemu",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/politics/2240247",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9207473",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.vedomosti.ru/economics/news/2026/12/23/1423414-nedelnaya-inflyatsiya-uskorilas",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX01aYWNSMGp2WVhqQUU5MGUxZ2J5STNHRXFwMFo2bm8tRTZLWkxLb1JJOFROZ3J1aGR6Z2EzTzhtRXZ6N1NRRnB1QUVJcDVxeGxva2tIVmlvWVhvVElZMDZQRmdGM1Racjc0STE1ZXE0blBPS3B6S05JX09IcC1UanhpUGZsTGVmWk9kcmF0YVYtNlBpaTQ5MVJQMXg4SGs0UjRwZFEtS0o2MDRBRHRVbXFwczhnMDl3dDNVYjl1blk?oc=5",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/23/na-yandeks-kartah-nad-sotnyami-voennyh-baz-dorisovali-lesa-eto-pozvolilo-obnaruzhit-ob-ekty-o-kotoryh-ranee-ne-bylo-izvestno",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://meduza.io/news/2026/12/23/telegram-skryl-komu-rossiyane-otpravlyayut-zvezdy-na-dnyah-iz-za-takoy-zvezdy-polzovatel-iz-rf-poluchil-15-let-kolonii",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://tass.com/politics/2240235",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29185",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/russia/1138573",
-    "added_at": 1798048998.3930445,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
     "added_at": 1798092264.416894,
     "source": "parsed_feed"
@@ -3147,6 +2917,101 @@
   {
     "url": "https://adindex.ru/news/tendencies/2026/12/30/352640.phtml",
     "added_at": 1798643476.1400898,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139874",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQREthX1NNTUlZdUVlV2pyMEdyN0RDVEJBTVA2TnVBOXZFVXgtQTBwczVPMXE4amFPV1FpV3ZFOGVmYktMT3RfMk43Um9jR3dhQ1owdFFIN0NSSmE3dVFsUnJueVZBNC10U0QtZlctcllxT2k4Y3RRNFlFSHNIclNCS0luWUZkOU9xMS1MMjBrYmJKbm5fSjExZkJGSjNFeXVqTGhEWUFqV0lPQWRLOC02bFppU2IxWDluUFJiV1JGN1Fmemg0Rnh6QmFhbWdrdk8wZlZKRTBjSQ?oc=5",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227425",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/feature/2026/12/30/direktor-meta-po-iskusstvennomu-intellektu-nazval-lyudey-debilami-kotoryh-zamenyat-neyroseti-potom-konechno-prishlos-izvinyatsya",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/30/1425340-ostalos-bez-sveta",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139875",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/world/1139871",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227368",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/economy/2243681",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227429",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/technology_and_media/30/12/2026/6b35430d0eb638dcebe173a4",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.cnews.ru/news/top/2026-12-29_angstrem_rasprodaet_2_milliona",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/society/news/2026/12/30/1425343-lishilas-vneshnego-energosnabzheniya",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227410",
+    "added_at": 1798654107.7464936,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tdDJ1YU94emkwSHQxY2VHUFVvOW01WmlKLXJ4Z21nYnZvcWdDYnNaRTJlNjBoR0YxVDg4bGI4ZDhodlM1Z2NuWFNtelJiYXh4YzNlYWMxdDhDcWRTSVVZ?oc=5",
+    "added_at": 1798654107.7464936,
     "source": "parsed_feed"
   }
 ]
