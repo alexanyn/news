@@ -1,55 +1,5 @@
 [
   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1139093",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1139091",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/world/1139090",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.interfax.ru/interview/1139052",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://t.me/neftegazchannel/29215",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9224967",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
-    "url": "https://www.kommersant.ru/doc/9224962",
-    "added_at": 1798286885.6833293,
-    "source": "parsed_feed"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
     "added_at": 1798298265.7424033,
     "source": "parsed_feed"
@@ -2882,6 +2832,61 @@
   {
     "url": "https://www.interfax.ru/russia/1140178",
     "added_at": 1798891305.0373824,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/politics/02/01/2027/6b385ba92679111ca50fe280",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://vc.ru/transport/3370217-tesla-ustupila-byd-po-obemu-prodazh?from=rss",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/the_financial_times_journal/9495",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://t.me/neftegazchannel/29276",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2027/01/02/hakery-atakovali-portal-gosuslug-v-litve-pohischeny-dannye-2-9-milliona-polzovateley",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2027/01/02/1425608-42-pogibli-v-irake",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2244461",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2244455",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9228051",
+    "added_at": 1798902755.7216308,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6aa3982a048df5576e86aee5",
+    "added_at": 1798902755.7216308,
     "source": "parsed_feed"
   }
 ]
