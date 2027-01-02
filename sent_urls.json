@@ -2803,5 +2803,75 @@
     "url": "https://www.interfax.ru/russia/1140120",
     "added_at": 1798870383.6331792,
     "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.rbc.ru/rbcfreenews/6b38a7f998cdbd0c19e7164b",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/feature/2027/01/02/bylo-stalo-kak-proshel-god-dlya-iskusstvennogo-intellekta",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227944",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/world/2244277",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227924",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2027/01/02/1425580-tusk-2027-god-budet",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/politics/news/2027/01/02/1425575-do-15-oktyabrya",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.interfax.ru/russia/1140152",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "http://government.ru/news/60935/",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.vedomosti.ru/business/news/2027/01/02/1425574-rosatom-prognoziruet",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://meduza.io/news/2027/01/02/nemetskaya-politsiya-ob-yavila-v-rozysk-pyat-chelovek-po-delu-o-hakerskih-atakah-na-holodilniki-sredi-nih-23-letnyaya-rossiyanka",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://www.kommersant.ru/doc/9227935",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
+  },
+  {
+    "url": "https://tass.com/politics/2244273",
+    "added_at": 1798880646.6855175,
+    "source": "parsed_feed"
   }
 ]
